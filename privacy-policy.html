@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CigMap – Privacy Policy / Datenschutzerklärung</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --gold:    #f5c518;
+      --dark:    #1a1a1a;
+      --text:    #222;
+      --muted:   #555;
+      --border:  #e5e5e5;
+      --bg-alt:  #f9f9f9;
+      --radius:  12px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: #fff;
+      line-height: 1.7;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--dark);
+      color: #fff;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+    header .logo {
+      font-size: 2.4rem;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+    }
+    header .logo span { color: var(--gold); }
+    header p {
+      margin-top: 6px;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+
+    /* ── Language toggle ── */
+    .lang-toggle {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      padding: 20px 24px 0;
+      background: var(--dark);
+    }
+    .lang-btn {
+      background: transparent;
+      border: 2px solid #444;
+      color: #ccc;
+      padding: 6px 20px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .lang-btn.active {
+      border-color: var(--gold);
+      color: var(--gold);
+      background: rgba(245,197,24,0.08);
+    }
+
+    /* ── Content wrapper ── */
+    .content {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* ── Language sections ── */
+    .lang-section { display: none; }
+    .lang-section.visible { display: block; }
+
+    /* ── Section heading ── */
+    .section-label {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--dark);
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 4px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      font-weight: 900;
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 40px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      margin: 36px 0 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2 .icon {
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    p { margin-bottom: 12px; color: var(--text); }
+
+    ul {
+      margin: 8px 0 12px 0;
+      padding-left: 0;
+      list-style: none;
+    }
+    ul li {
+      padding: 6px 0 6px 24px;
+      position: relative;
+      color: var(--text);
+    }
+    ul li::before {
+      content: '›';
+      position: absolute;
+      left: 6px;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    /* ── Info cards ── */
+    .card {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin: 16px 0;
+      font-size: 0.92rem;
+    }
+    .card strong { display: block; margin-bottom: 4px; }
+
+    /* ── Highlight box ── */
+    .highlight {
+      background: #fffbea;
+      border: 1px solid #ffe58f;
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin: 24px 0;
+      font-size: 0.92rem;
+    }
+
+    /* ── Contact block ── */
+    .contact-block {
+      background: var(--dark);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      margin-top: 40px;
+    }
+    .contact-block h3 { font-size: 1rem; margin-bottom: 8px; color: var(--gold); }
+    .contact-block a { color: var(--gold); text-decoration: none; }
+    .contact-block a:hover { text-decoration: underline; }
+    .contact-block p { color: #ccc; margin: 0; font-size: 0.9rem; }
+
+    /* ── Divider ── */
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 48px 0;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 28px 24px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      border-top: 1px solid var(--border);
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 500px) {
+      h1 { font-size: 1.5rem; }
+      h2 { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🚬 Cig<span>Map</span></div>
+  <p>Privacy Policy &amp; Datenschutzerklärung</p>
+</header>
+
+<div class="lang-toggle">
+  <button class="lang-btn active" onclick="setLang('de')" id="btn-de">🇩🇪 Deutsch</button>
+  <button class="lang-btn"        onclick="setLang('en')" id="btn-en">🇬🇧 English</button>
+</div>
+
+<div class="content">
+
+  <!-- ═══════════════ DEUTSCH ═══════════════ -->
+  <div class="lang-section visible" id="section-de">
+
+    <span class="section-label">Deutsch</span>
+    <h1>Datenschutzerklärung</h1>
+    <p class="subtitle">
+      Zuletzt aktualisiert: Juni 2025 &nbsp;·&nbsp;
+      Entwickler: Timo Mosmann &nbsp;·&nbsp;
+      App: CigMap
+    </p>
+
+    <div class="highlight">
+      Deine Privatsphäre ist uns wichtig. Diese Erklärung beschreibt, welche Daten CigMap erhebt, wie sie verwendet werden und welche Rechte du hast.
+    </div>
+
+    <h2><span class="icon">👤</span> 1. Verantwortlicher</h2>
+    <p>
+      Verantwortlich für die Verarbeitung deiner personenbezogenen Daten ist:<br>
+      <strong>Timo Mosmann</strong><br>
+      E-Mail: <a href="mailto:timo.mosmann@gmx.de">timo.mosmann@gmx.de</a>
+    </p>
+
+    <h2><span class="icon">📋</span> 2. Erhobene Daten</h2>
+    <p>CigMap erhebt ausschließlich die folgenden Daten, die für den Betrieb der App notwendig sind:</p>
+    <div class="card">
+      <strong>E-Mail-Adresse</strong>
+      Wird für die Kontoerstellung und Anmeldung benötigt.
+    </div>
+    <div class="card">
+      <strong>Benutzername</strong>
+      Wird öffentlich in der Rangliste und auf der Karte angezeigt.
+    </div>
+    <div class="card">
+      <strong>GPS-Standort</strong>
+      Wird verwendet, um Automaten in deiner Nähe anzuzeigen und neue Einträge geografisch zu verifizieren. Der Standort wird nur erfasst, während du die App aktiv verwendest – niemals im Hintergrund.
+    </div>
+    <div class="card">
+      <strong>Fotos (Maschinenfoto &amp; Selfie)</strong>
+      Werden ausschließlich zur Verifizierung neuer Automaten-Einträge hochgeladen und gespeichert. Sie werden nicht für andere Zwecke verwendet.
+    </div>
+    <div class="card">
+      <strong>Profilbild (optional)</strong>
+      Wird freiwillig hochgeladen und öffentlich auf deinem Profil angezeigt.
+    </div>
+
+    <h2><span class="icon">🎯</span> 3. Zweck der Datenverarbeitung</h2>
+    <ul>
+      <li>Bereitstellung und Betrieb der CigMap-Dienste</li>
+      <li>Darstellung von Zigarettenautomaten auf der Karte</li>
+      <li>Verifizierung neuer Automaten-Einträge durch Foto-Nachweis</li>
+      <li>Betrieb des Ranglisten-Systems</li>
+      <li>Erkennung und Verhinderung von Missbrauch (z. B. Standort-Spoofing)</li>
+    </ul>
+
+    <h2><span class="icon">🏛️</span> 4. Rechtsgrundlage</h2>
+    <p>
+      Die Verarbeitung deiner Daten erfolgt auf Grundlage deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sowie zur Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO), da die Daten für die Nutzung der App erforderlich sind.
+    </p>
+
+    <h2><span class="icon">🌍</span> 5. Datenspeicherung &amp; Sicherheit</h2>
+    <p>
+      Alle Daten werden sicher auf Servern von <strong>Supabase</strong> in der <strong>Europäischen Union</strong> gespeichert. Supabase ist ISO 27001-zertifiziert und SOC 2 Type II-konform. Die Übertragung erfolgt ausschließlich verschlüsselt (HTTPS/TLS). Passwörter werden nicht im Klartext gespeichert.
+    </p>
+
+    <h2><span class="icon">🚫</span> 6. Weitergabe an Dritte</h2>
+    <p>
+      Deine Daten werden <strong>nicht verkauft, vermietet oder an Dritte weitergegeben</strong>. Es findet kein Einsatz von Werbenetzwerken oder Tracking-Diensten statt.
+    </p>
+    <p>Subdienstleister mit Datenzugang:</p>
+    <ul>
+      <li><strong>Supabase Inc.</strong> – Datenbankinfrastruktur (EU-Server, DPA vorhanden)</li>
+      <li><strong>OpenStreetMap / Nominatim</strong> – anonymisierte Standortanfragen zur Geokodierung (keine Kontozuordnung)</li>
+    </ul>
+
+    <h2><span class="icon">🕐</span> 7. Speicherdauer</h2>
+    <p>
+      Deine Daten werden gespeichert, solange dein Konto aktiv ist. Nach Kontolöschung werden alle personenbezogenen Daten innerhalb von <strong>30 Tagen</strong> unwiderruflich gelöscht.
+    </p>
+
+    <h2><span class="icon">⚖️</span> 8. Deine Rechte (DSGVO)</h2>
+    <p>Du hast folgende Rechte bezüglich deiner Daten:</p>
+    <ul>
+      <li><strong>Auskunftsrecht</strong> – Welche Daten sind gespeichert?</li>
+      <li><strong>Berichtigungsrecht</strong> – Falsche Daten korrigieren lassen</li>
+      <li><strong>Recht auf Löschung</strong> – Konto und alle Daten löschen lassen</li>
+      <li><strong>Recht auf Datenübertragbarkeit</strong> – Export deiner Daten</li>
+      <li><strong>Widerspruchsrecht</strong> – Verarbeitung widersprechen</li>
+      <li><strong>Recht auf Einschränkung</strong> – Verarbeitung einschränken lassen</li>
+    </ul>
+    <p>
+      Um dein Konto und alle zugehörigen Daten zu löschen, sende eine E-Mail an <a href="mailto:timo.mosmann@gmx.de">timo.mosmann@gmx.de</a> mit dem Betreff „Kontolöschung". Die Löschung erfolgt innerhalb von 30 Tagen.
+    </p>
+
+    <h2><span class="icon">🔞</span> 9. Mindestalter</h2>
+    <p>
+      CigMap richtet sich ausschließlich an Nutzer ab <strong>17 Jahren</strong>. Wir erheben wissentlich keine Daten von Personen unter 17 Jahren. Falls uns bekannt wird, dass ein Minderjähriger ein Konto erstellt hat, wird es umgehend gelöscht.
+    </p>
+
+    <h2><span class="icon">🔄</span> 10. Änderungen dieser Erklärung</h2>
+    <p>
+      Bei wesentlichen Änderungen werden Nutzer über die App oder per E-Mail informiert. Das Datum der letzten Aktualisierung ist oben angegeben.
+    </p>
+
+    <div class="contact-block">
+      <h3>Datenschutz-Kontakt</h3>
+      <p>Bei Fragen zum Datenschutz erreichst du uns unter:</p>
+      <p style="margin-top:8px"><a href="mailto:timo.mosmann@gmx.de">timo.mosmann@gmx.de</a></p>
+    </div>
+  </div>
+
+  <!-- ═══════════════ ENGLISH ═══════════════ -->
+  <div class="lang-section" id="section-en">
+
+    <span class="section-label">English</span>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">
+      Last updated: June 2025 &nbsp;·&nbsp;
+      Developer: Timo Mosmann &nbsp;·&nbsp;
+      App: CigMap
+    </p>
+
+    <div class="highlight">
+      Your privacy matters to us. This policy explains what data CigMap collects, how it is used, and what rights you have.
+    </div>
+
+    <h2><span class="icon">👤</span> 1. Data Controller</h2>
+    <p>
+      The person responsible for processing your personal data is:<br>
+      <strong>Timo Mosmann</strong><br>
+      Email: <a href="mailto:timo.mosmann@gmx.de">timo.mosmann@gmx.de</a>
+    </p>
+
+    <h2><span class="icon">📋</span> 2. Data We Collect</h2>
+    <p>CigMap collects only the following data, which is necessary to operate the service:</p>
+    <div class="card">
+      <strong>Email address</strong>
+      Required for account creation and login.
+    </div>
+    <div class="card">
+      <strong>Username</strong>
+      Displayed publicly on the leaderboard and map.
+    </div>
+    <div class="card">
+      <strong>GPS location</strong>
+      Used to show nearby machines and to geographically verify new submissions. Location is only accessed while you are actively using the app — never in the background.
+    </div>
+    <div class="card">
+      <strong>Photos (machine photo &amp; selfie)</strong>
+      Uploaded solely for the purpose of verifying new machine submissions. Not used for any other purpose.
+    </div>
+    <div class="card">
+      <strong>Profile picture (optional)</strong>
+      Voluntarily uploaded and displayed publicly on your profile.
+    </div>
+
+    <h2><span class="icon">🎯</span> 3. Purpose of Processing</h2>
+    <ul>
+      <li>Providing and operating the CigMap service</li>
+      <li>Displaying cigarette vending machines on the map</li>
+      <li>Verifying new machine submissions through photo evidence</li>
+      <li>Operating the leaderboard system</li>
+      <li>Detecting and preventing abuse (e.g. location spoofing)</li>
+    </ul>
+
+    <h2><span class="icon">🏛️</span> 4. Legal Basis</h2>
+    <p>
+      Processing is based on your consent (Art. 6(1)(a) GDPR) and on the performance of a contract (Art. 6(1)(b) GDPR), as the data is necessary to use the app.
+    </p>
+
+    <h2><span class="icon">🌍</span> 5. Data Storage &amp; Security</h2>
+    <p>
+      All data is stored securely on <strong>Supabase</strong> servers located in the <strong>European Union</strong>. Supabase is ISO 27001 certified and SOC 2 Type II compliant. All data transfers are encrypted via HTTPS/TLS. Passwords are never stored in plain text.
+    </p>
+
+    <h2><span class="icon">🚫</span> 6. Third-Party Sharing</h2>
+    <p>
+      Your data is <strong>never sold, rented, or shared with third parties</strong>. We do not use advertising networks or tracking services.
+    </p>
+    <p>Sub-processors with data access:</p>
+    <ul>
+      <li><strong>Supabase Inc.</strong> – Database infrastructure (EU servers, DPA in place)</li>
+      <li><strong>OpenStreetMap / Nominatim</strong> – Anonymised location lookups for geocoding (not linked to your account)</li>
+    </ul>
+
+    <h2><span class="icon">🕐</span> 7. Retention Period</h2>
+    <p>
+      Your data is retained for as long as your account is active. Upon account deletion, all personal data is permanently deleted within <strong>30 days</strong>.
+    </p>
+
+    <h2><span class="icon">⚖️</span> 8. Your Rights (GDPR)</h2>
+    <p>You have the following rights regarding your data:</p>
+    <ul>
+      <li><strong>Right of access</strong> – Find out what data is stored</li>
+      <li><strong>Right to rectification</strong> – Correct inaccurate data</li>
+      <li><strong>Right to erasure</strong> – Delete your account and all data</li>
+      <li><strong>Right to data portability</strong> – Export your data</li>
+      <li><strong>Right to object</strong> – Object to processing</li>
+      <li><strong>Right to restriction</strong> – Restrict processing</li>
+    </ul>
+    <p>
+      To delete your account and all associated data, send an email to <a href="mailto:timo.mosmann@gmx.de">timo.mosmann@gmx.de</a> with the subject "Account Deletion". Deletion will be completed within 30 days.
+    </p>
+
+    <h2><span class="icon">🔞</span> 9. Age Requirement</h2>
+    <p>
+      CigMap is intended for users aged <strong>17 and older</strong>. We do not knowingly collect data from anyone under 17. If we become aware that a minor has created an account, it will be deleted promptly.
+    </p>
+
+    <h2><span class="icon">🔄</span> 10. Changes to This Policy</h2>
+    <p>
+      Users will be notified of significant changes via the app or by email. The date of the last update is shown above.
+    </p>
+
+    <div class="contact-block">
+      <h3>Privacy Contact</h3>
+      <p>For any privacy-related questions, please reach out at:</p>
+      <p style="margin-top:8px"><a href="mailto:timo.mosmann@gmx.de">timo.mosmann@gmx.de</a></p>
+    </div>
+  </div>
+
+</div><!-- /content -->
+
+<footer>
+  &copy; 2025 CigMap &nbsp;·&nbsp; Timo Mosmann &nbsp;·&nbsp;
+  <a href="mailto:timo.mosmann@gmx.de" style="color:inherit">timo.mosmann@gmx.de</a>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.lang-section').forEach(function(el) {
+      el.classList.remove('visible');
+    });
+    document.querySelectorAll('.lang-btn').forEach(function(btn) {
+      btn.classList.remove('active');
+    });
+    document.getElementById('section-' + lang).classList.add('visible');
+    document.getElementById('btn-' + lang).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
